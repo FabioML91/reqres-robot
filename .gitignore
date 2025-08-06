@@ -1,0 +1,37 @@
+
+*.classpath
+*.project
+*.settings/
+.vscode/
+interactive_console_output.xml
+
+
+.idea/
+*.iml
+out/
+
+# Maven
+target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+
+# Robot Framework generated files
+logs/
+output.xml
+report.html
+log.html
+
+# Arquivos temporários de execução
+response.json
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Python virtual environment (se usar)
+venv/
+__pycache__/
+
